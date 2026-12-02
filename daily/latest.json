@@ -1,17 +1,18 @@
 {
   "latest": {
-    "date": "2026-11-30",
-    "seed": "2026-11-30",
-    "root": 10,
+    "date": "2026-12-02",
+    "seed": "2026-12-02",
+    "root": 5,
     "mode": "minor",
-    "key": "B\u266d minor",
-    "relative": "C\u266f major",
-    "mood": "Ascent",
-    "mood_desc": "rising, hopeful, forward",
-    "bpm": 75,
-    "path": "daily/2026-11-30.html"
+    "key": "F minor",
+    "relative": "A\u266d major",
+    "mood": "Glass",
+    "mood_desc": "bright, crystalline, airy",
+    "bpm": 100,
+    "path": "daily/2026-12-02.html"
   },
   "days": [
+    "2026-12-02",
     "2026-11-30",
     "2026-11-29",
     "2026-11-28",
