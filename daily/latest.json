@@ -1,17 +1,18 @@
 {
   "latest": {
-    "date": "2026-12-09",
-    "seed": "2026-12-09",
-    "root": 9,
-    "mode": "major",
-    "key": "A major",
-    "relative": "F\u266f minor",
-    "mood": "Noir",
-    "mood_desc": "low, slow and shadowed",
-    "bpm": 95,
-    "path": "daily/2026-12-09.html"
+    "date": "2026-12-11",
+    "seed": "2026-12-11",
+    "root": 4,
+    "mode": "minor",
+    "key": "E minor",
+    "relative": "G major",
+    "mood": "Pulse",
+    "mood_desc": "driving, rhythmic, tight",
+    "bpm": 125,
+    "path": "daily/2026-12-11.html"
   },
   "days": [
+    "2026-12-11",
     "2026-12-09",
     "2026-12-08",
     "2026-12-07",
