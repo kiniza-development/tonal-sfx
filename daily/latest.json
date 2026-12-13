@@ -1,17 +1,18 @@
 {
   "latest": {
-    "date": "2026-12-12",
-    "seed": "2026-12-12",
-    "root": 1,
-    "mode": "major",
-    "key": "C\u266f major",
-    "relative": "B\u266d minor",
-    "mood": "Reveal",
-    "mood_desc": "build into a title card",
-    "bpm": 90,
-    "path": "daily/2026-12-12.html"
+    "date": "2026-12-13",
+    "seed": "2026-12-13",
+    "root": 2,
+    "mode": "minor",
+    "key": "D minor",
+    "relative": "F major",
+    "mood": "Drift",
+    "mood_desc": "floating, unhurried, wide",
+    "bpm": 100,
+    "path": "daily/2026-12-13.html"
   },
   "days": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-11",
     "2026-12-09",
