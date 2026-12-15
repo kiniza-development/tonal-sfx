@@ -1,17 +1,18 @@
 {
   "latest": {
-    "date": "2026-12-13",
-    "seed": "2026-12-13",
+    "date": "2026-12-15",
+    "seed": "2026-12-15",
     "root": 2,
     "mode": "minor",
     "key": "D minor",
     "relative": "F major",
-    "mood": "Drift",
-    "mood_desc": "floating, unhurried, wide",
-    "bpm": 100,
-    "path": "daily/2026-12-13.html"
+    "mood": "Noir",
+    "mood_desc": "low, slow and shadowed",
+    "bpm": 90,
+    "path": "daily/2026-12-15.html"
   },
   "days": [
+    "2026-12-15",
     "2026-12-13",
     "2026-12-12",
     "2026-12-11",
