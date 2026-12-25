@@ -1,17 +1,18 @@
 {
   "latest": {
-    "date": "2026-12-24",
-    "seed": "2026-12-24",
-    "root": 11,
+    "date": "2026-12-25",
+    "seed": "2026-12-25",
+    "root": 7,
     "mode": "minor",
-    "key": "B minor",
-    "relative": "D major",
-    "mood": "Nocturne",
-    "mood_desc": "late-night, intimate, warm",
-    "bpm": 75,
-    "path": "daily/2026-12-24.html"
+    "key": "G minor",
+    "relative": "B\u266d major",
+    "mood": "Glass",
+    "mood_desc": "bright, crystalline, airy",
+    "bpm": 100,
+    "path": "daily/2026-12-25.html"
   },
   "days": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
